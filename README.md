@@ -1,16 +1,14 @@
-# React + Vite
+# Portafolio de Alan
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Hecho con React y Vite.
 
-Currently, two official plugins are available:
+- `npm install` instala las dependencias
+- `npm run dev` lo abre en local
+- `npm run build` genera la versión final
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Textos y opciones del pedido: `src/datos.js`
+- Tu foto: guardala como `src/img/foto.jpg`
+- Servidor que controla y envía los pedidos: `api/pedido.js` (claves en `.env.example`)
+- Reglas de validación y signos permitidos: `src/validar.js`
+- Precios y beneficios de los planes: `src/planes.js`
+- Cabeceras de seguridad: `vercel.json`
