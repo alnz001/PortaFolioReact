@@ -1,5 +1,5 @@
 // TÉRMINOS Y CONDICIONES. Es un texto de base: hacelo revisar por un abogado antes de publicarlo.
-import { ANTICIPO, DESCUENTO_RENOVAR } from "./planes.js";
+import { ANTICIPO, AVANCE_HORAS, DESCUENTO_RENOVAR, ENTREGA_DIAS } from "./planes.js";
 
 // Datos de quién vende: la ley pide mostrarlos antes de contratar. Los que están vacíos no aparecen.
 export const titular = { "Nombre completo": "", CUIT: "", Domicilio: "", Mail: "", "Horario de atención": "" };
@@ -19,7 +19,10 @@ export const terminos = [
   ]],
   ["Qué incluye cada plan", [
     "Cada plan incluye lo que figura en su tarjeta: dominio, hosting, rondas de cambios y soporte, por el tiempo indicado.",
-    "El soporte cubre arreglar errores de lo que entregué. Las funciones nuevas se presupuestan aparte.",
+    "Si no elegís un plan, tu proyecto incluye una ronda de cambios.",
+    "Si algo de lo que entregué falla por un error mío, lo arreglo sin costo, tengas plan o no. No se descuenta de las rondas de cambios ni de los demás beneficios.",
+    "El soporte es la ayuda para usar tu proyecto y resolver dudas durante el tiempo indicado. Las funciones nuevas se presupuestan aparte.",
+    "Si tu plan incluye un dominio, el dominio es tuyo.",
   ]],
   ["Cuando termina el tiempo de tu plan", [
     `Si querés seguir con el mismo plan, lo renovás con un ${DESCUENTO_RENOVAR}% de descuento sobre su precio vigente. La renovación cubre el hosting, las copias de seguridad y el soporte por el mismo tiempo que trae el plan.`,
@@ -30,6 +33,8 @@ export const terminos = [
   ["Cuándo empieza el trabajo", [
     `No avanzo con el proyecto sin el pago previo: el del plan, o el ${ANTICIPO}% del total si no elegiste uno. Primero verifico que la transferencia se haya acreditado.`,
     "Con el pago verificado, te pido que me confirmes por escrito que querés arrancar. Recién ahí empiezo a programar y registro tu dominio, si tu plan lo incluye. Ese mensaje marca el inicio del trabajo a tu medida.",
+    `Dentro de las ${AVANCE_HORAS} horas de verificado el pago te muestro un primer avance.`,
+    `El plazo habitual de entrega es de ${ENTREGA_DIAS} días hábiles desde que el pago está verificado y tengo tu material. Según el proyecto puede ser menor o mayor, y en las apps se define en cada caso: vale el que acordamos por escrito.`,
     "Para cumplir el plazo necesito que me pases a tiempo los textos, las fotos y los datos. Si se demoran, el plazo se corre los mismos días.",
   ]],
   ["Arrepentimiento y devoluciones", [

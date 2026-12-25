@@ -79,7 +79,7 @@ export default function Planes({ tipo, setTipo, plan, setPlan }) {
         <div className="sinplan" ref={ref} data-activo={visible}>
           <div>
             <h3>¿No querés un plan? Lo hablamos <span className="charla" aria-hidden="true"><i /><i /><i /></span></h3>
-            <p>Me contás qué necesitás y acordamos un precio final. Te entrego solo lo que pediste: {entrega}. No incluye dominio, hosting, soporte ni los demás beneficios.</p>
+            <p>Me contás qué necesitás y acordamos un precio final. Te entrego solo lo que pediste: {entrega}. Incluye una ronda de cambios y, si hay un error mío, lo arreglo igual. No incluye dominio, hosting, soporte ni los demás beneficios.</p>
             <ol className="senda">
               <li>Hablamos por WhatsApp y cerramos el precio</li>
               <li>Transferís el {ANTICIPO}% del total</li>

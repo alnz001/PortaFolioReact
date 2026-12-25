@@ -1,4 +1,6 @@
 // Contenido editable del portafolio.
+export const EDAD = 25; // acordate de actualizarla
+export const CIUDAD = "Buenos Aires, Capital Federal";
 export const WHATSAPP = "5491154737617";
 export const INSTAGRAM = "https://www.instagram.com/alaaanbj_";
 export const GITHUB = "https://github.com/alnz001";

@@ -5,6 +5,7 @@ import Inicio from "./components/Inicio.jsx";
 import Proyectos from "./components/Proyectos.jsx";
 import Planes from "./components/Planes.jsx";
 import Logo from "./components/Logo.jsx";
+import Preguntas from "./components/Preguntas.jsx";
 import Pedido from "./components/Pedido.jsx";
 import SobreMi from "./components/SobreMi.jsx";
 import Icono from "./components/Icono.jsx";
@@ -39,6 +40,7 @@ export default function App() {
         <nav aria-label="Secciones">
           <a href="#proyectos">Proyectos</a>
           <a href="#planes">Planes</a>
+          <a href="#preguntas">Preguntas</a>
           <a href="#pedido">Tu idea</a>
           <a href="#sobre-mi">Sobre mí</a>
         </nav>
@@ -49,6 +51,7 @@ export default function App() {
         <Inicio />
         <Proyectos pedir={setTipo} />
         <Planes tipo={tipo} setTipo={setTipo} plan={plan} setPlan={setPlan} />
+        <Preguntas />
         <Pedido tipo={tipo} setTipo={setTipo} plan={plan} setPlan={setPlan} />
         <SobreMi />
       </main>

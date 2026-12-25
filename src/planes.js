@@ -6,6 +6,8 @@
 // Cuando se termina el tiempo del plan:
 export const DESCUENTO_RENOVAR = 20; // % menos si sigue con el mismo plan. Si cambia de plan, paga el precio común
 export const ANTICIPO = 50; // % del total que paga quien no elige plan, antes de empezar
+export const ENTREGA_DIAS = 7; // días hábiles, plazo habitual
+export const AVANCE_HORAS = 24; // primer avance, desde que se verifica el pago
 export const renovar = (precio) => Math.round((precio * (100 - DESCUENTO_RENOVAR)) / 10000) * 100;
 export const actualizado = "diciembre de 2026";
 export const pesos = (n) => `$ ${Math.round(n).toLocaleString("es-AR")}`;
